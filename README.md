@@ -18,7 +18,7 @@ The dTelecom network uses this Go selective forwarding unit (SFU) for WebRTC cal
 
 ## Build an application
 
-Create a dTelecom Cloud project and keep its API key and secret on your backend. The backend requests a participant token and the corresponding node URL. Pass both to the client when it joins the room. [dTelecom Cloud](https://cloud.dtelecom.org/) · [Connect to a room](https://docs.dtelecom.org/rooms/connect/)
+Create a dTelecom Cloud project and keep its API key and secret on your backend. Return each participant’s token, primary node URL and ranked fallback URLs from your backend. Pass all three to the room client. [dTelecom Cloud](https://cloud.dtelecom.org/) · [Connect to a room](https://docs.dtelecom.org/rooms/connect/)
 
 | Developer task | dTelecom packages |
 | --- | --- |
@@ -27,9 +27,8 @@ Create a dTelecom Cloud project and keep its API key and secret on your backend.
 | Join from a native Android app | [Kotlin SDK · Maven Central](https://central.sonatype.com/artifact/org.dtelecom/rtc-android/1.0.0) and [Rooms example](https://github.com/dTelecom/client-sdk-android/tree/1.0.0/examples/rooms) |
 | Join from a React Native app | [React Native SDK](https://github.com/dTelecom/client-sdk-react-native) and [Rooms example](https://github.com/dTelecom/client-sdk-react-native/tree/v2.1.0/example) |
 | Issue tokens and administer rooms | [JavaScript / TypeScript backend SDK](https://github.com/dTelecom/server-sdk-js) or the [Go SDK](https://github.com/dTelecom/server-sdk-go) using its `cloud` package · [Python Cloud SDK](https://pypi.org/project/dtelecom-server-sdk/) |
-| Join from a Go service | [Go participant SDK](https://github.com/dTelecom/server-sdk-go) |
-| Build a voice agent | [JavaScript agents framework](https://github.com/dTelecom/agents-js) |
-| Join from Python or run a voice agent | [Python RTC, standalone agents and Pipecat guide](https://docs.dtelecom.org/guides/python/) |
+| Join from a server process | [Node.js media SDK](https://github.com/dTelecom/server-sdk-node), [Go participant SDK](https://github.com/dTelecom/server-sdk-go) or [Python audio and data participant](https://docs.dtelecom.org/guides/python/#join-from-a-python-participant) |
+| Build a voice agent | [JavaScript agents](https://github.com/dTelecom/agents-js) or [standalone Python agents and Pipecat](https://docs.dtelecom.org/guides/python/#run-a-standalone-or-pipecat-voice-agent) |
 
 For runnable app examples, see [Meet](https://github.com/dTelecom/dtelecom-meet) and [Live streaming with OBS/WHIP](https://github.com/dTelecom/dtelecom-live). Find package details and additional examples in the [SDK catalog](https://docs.dtelecom.org/reference/sdks/) and [example index](https://docs.dtelecom.org/reference/examples/).
 
